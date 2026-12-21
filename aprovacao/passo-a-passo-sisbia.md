@@ -12,7 +12,7 @@ Questões escolhidas pelo Gabriel em 2026-12-21 (arquivo `aprovacao/aprovacao-qu
 
 ## Instruções para quem preenche (pessoa ou extensão do navegador)
 
-1. Abrir no SISBIA a elaboração do item indicado na coluna Item, no ambiente que o Gabriel usar.
+1. Abrir a página de inscrição de novos itens do SISBIA, informada pelo Gabriel em 2026-12-21: https://sisbia.senai.br/main/order/items/:5519. Nela, abrir a elaboração do item indicado na coluna Item.
 2. Preencher as etapas na ordem da tela: Etapa 1 (Metadados), Etapa 2 (Contexto e Suporte), Etapa 3 (Comando) e Etapa 4 (Alternativas, Gabarito e Justificativas).
 3. Copiar cada bloco exatamente como está, sem reescrever, traduzir ou corrigir. Nos campos de seleção, escolher a opção com o mesmo texto.
 4. Quando o suporte for tabela ou pseudocódigo e a tela pedir imagem, parar e avisar o Gabriel, porque o repositório ainda não tem as imagens em `assets/`.
