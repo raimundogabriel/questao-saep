@@ -1,0 +1,16 @@
+# Metadados do item, preenchidos antes de redigir
+item: 34                   # número na tabela de distribuição
+codigo_sisbia: null        # preenchido após o cadastro
+elaborador: Gabriel
+dificuldade: null          # Fácil | Médio | Difícil
+capacidade: null           # código da capacidade na matriz
+funcao: null
+subfuncao: null
+padrao_desempenho: null
+conhecimentos: []          # números do catálogo de conhecimentos
+nivel_cognitivo: null
+tema: null
+status: a fazer            # a fazer | em andamento | aguardando revisão | aprovado
+revisoes:
+  tecnica: pendente
+  pedagogica: pendente
