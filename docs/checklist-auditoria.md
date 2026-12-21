@@ -4,8 +4,8 @@ Marque cada ponto por item e registre o resultado em `.claude/memory/validacoes.
 
 ## Estrutura (Revisor Técnico)
 
-- [ ] O item está em `itens/item-NN/`, com NN igual ao número da tabela de distribuição.
-- [ ] Existem `item.md`, `metadados.yml`, `revisao-tecnica.md` e `revisao-pedagogica.md`.
+- [ ] O item está em `itens/item-NN/<nivel>/`, com NN igual ao número da tabela de distribuição e nivel em `facil`, `medio` ou `dificil`.
+- [ ] Cada versão tem `item.md`, `metadados.yml`, `revisao-tecnica.md`, `revisao-pedagogica.md` e `assets/`.
 - [ ] `metadados.yml` está completo e bate com a tabela de distribuição.
 - [ ] O cruzamento capacidade × função × subfunção × conhecimento existe na matriz vigente.
 - [ ] Todo arquivo citado em `item.md` existe em `assets/` e abre.

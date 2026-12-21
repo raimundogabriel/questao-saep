@@ -17,3 +17,22 @@ Uma linha por verificação. Status: `OK`, `Não conforme`, `Pendente`.
 | 2026-12-21 | Estrutura (auditoria) | `agentes/` com os arquivos que o README cita | `revisor-tecnico.md` e `revisor-pedagogico.md` não existem | Pendente | Gabriel fornece os prompts |
 | 2026-12-21 | Estrutura (auditoria) | `docs/fontes.md` com a versão da tabela usada | Data da tabela desatualizada (ela mudou às 14:54) | Não conforme, corrigido | Data atualizada neste commit |
 | 2026-12-21 | Estrutura (auditoria) | Assets citados existem | Nenhum asset citado ainda; só `.gitkeep` | OK | Nenhuma |
+| 2026-12-21 | 30 fácil | C3 × 2.4 × 7, Aplicar; gabarito único | Pilha; teste de mesa simulado; gabarito a | OK | Nenhuma |
+| 2026-12-21 | 30 médio | idem; relaciona 2+ informações | Matriz 3×3 com laços aninhados; simulado; gabarito c | OK | Nenhuma |
+| 2026-12-21 | 30 difícil | idem; vários dados, alternativas próximas | Fila de registros com reinserção; simulado; gabarito b; seis repetições | OK (atenção ao tempo) | Gabriel confere se cabe em 3 min |
+| 2026-12-21 | 31 fácil | C3 × 2.4 × 8, Aplicar; gabarito único | Busca sequencial; simulado; gabarito c | OK (atenção) | Distrator d é o menos atrativo; trocar se o Gabriel quiser |
+| 2026-12-21 | 31 médio | idem; relaciona 2+ informações | Uma passagem da bolha; simulado; gabarito c | OK | Nenhuma |
+| 2026-12-21 | 31 difícil | idem; vários dados, alternativas próximas | Busca binária; simulado com as três hipóteses de erro; gabarito c | OK | Nenhuma |
+| 2026-12-21 | 33 fácil | C4 × 1.1 × 10, Aplicar; gabarito único | GRANT SELECT, INSERT; gabarito b | OK | Nenhuma |
+| 2026-12-21 | 33 médio | idem; relaciona 2+ informações | UPDATE executado em banco de teste; gabarito b | OK (atenção) | Alternativas começam com o mesmo trecho SQL, como no item 11 aprovado |
+| 2026-12-21 | 33 difícil | idem; vários dados, alternativas próximas | CREATE TABLE executado em banco de teste com 6 casos; gabarito a | OK (atenção) | Alternativas longas (~185 caracteres) |
+| 2026-12-21 | 34 fácil | C4 × 1.1 × 11, Aplicar; tema diferente do item 11 (3FN) | 1FN, telefones multivalorados; gabarito a | OK | Nenhuma |
+| 2026-12-21 | 34 médio | idem; relaciona 2+ informações | 2FN com chave composta; gabarito b | OK | Nenhuma |
+| 2026-12-21 | 34 difícil | idem; vários dados, alternativas próximas | 2FN, preço de lista × valor negociado; extensões iguais; gabarito d | OK | Nenhuma |
+| 2026-12-21 | 35 fácil | C4 × 2.2 × 12, Aplicar; gabarito único | Parâmetros de conexão por ambiente; gabarito d | OK (atenção) | Pode ser lido como Lembrar; aceitável em Fácil |
+| 2026-12-21 | 35 médio | idem; relaciona 2+ informações | Ordem de scripts DDL na implantação; gabarito c | Pendente | Gabriel confirma se o conhecimento 12 cobre a criação da estrutura do banco na implantação |
+| 2026-12-21 | 35 difícil | idem; vários dados, alternativas próximas | Limite de conexões simultâneas; gabarito b | OK | Nenhuma |
+| 2026-12-21 | 15 versões (estrutura) | Cada versão com item.md, metadados.yml, as duas revisões e assets/ | Presentes em itens/item-NN/{facil,medio,dificil}/ | OK | Nenhuma |
+| 2026-12-21 | 15 versões (forma) | Comando com ?, sem termos proibidos; 4 alternativas ordenadas, sem ponto final; fórmula do gabarito; 3 distratores no padrão SISBIA | Conferido por script nos 15 arquivos | OK | Nenhuma |
+
+Revisões das 15 versões feitas por Claude nas perspectivas dos agentes revisor técnico e pedagógico (pasta sisbia_saep). O parecer de cada versão está em `revisao-tecnica.md` e `revisao-pedagogica.md`. Falta a revisão do Gabriel.

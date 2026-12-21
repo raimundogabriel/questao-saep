@@ -1,0 +1,20 @@
+# Metadados do item 34, versão médio. Cruzamento copiado de ../metadados.yml. Fonte: TABELA DE ITENS.xlsx (Drive, pasta DS-ITENS), lida em 2026-12-21.
+item: 34
+codigo_sisbia: null        # vazio na tabela; preencher após o cadastro
+elaborador: Gabriel
+dificuldade: Médio
+capacidade: C4
+capacidade_descricao: "Utilizar técnicas de modelagem e linguagem na manipulação de banco de dados."
+funcao: 1
+subfuncao: "1.1"
+subfuncao_descricao: "Realizar interação com banco de dados"
+padrao_desempenho: "3 - Seguindo procedimentos de normalização e padronização de dados"
+conhecimentos:
+  - numero: 11
+    nome: "Normalização de dados"
+nivel_cognitivo: Aplicar       # nível oficial da capacidade na matriz
+tema: "2FN: dependência parcial em chave composta (projeto × funcionário)"
+status: aguardando revisão  # a fazer | em andamento | aguardando revisão | aprovado
+revisoes:
+  tecnica: feita por Claude em 2026-12-21; falta a do Gabriel
+  pedagogica: feita por Claude em 2026-12-21; falta a do Gabriel

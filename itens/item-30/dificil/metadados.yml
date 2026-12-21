@@ -1,0 +1,20 @@
+# Metadados do item 30, versão difícil. Cruzamento copiado de ../metadados.yml. Fonte: TABELA DE ITENS.xlsx (Drive, pasta DS-ITENS), lida em 2026-12-21.
+item: 30
+codigo_sisbia: null        # vazio na tabela; preencher após o cadastro
+elaborador: Gabriel
+dificuldade: Difícil
+capacidade: C3
+capacidade_descricao: "Aplicar lógica de programação na resolução de problemas computacionais."
+funcao: 2
+subfuncao: "2.4"
+subfuncao_descricao: "Codificar sistemas"
+padrao_desempenho: "5 - Utilizando linguagens de programação"
+conhecimentos:
+  - numero: 7
+    nome: "Estrutura de dados"
+nivel_cognitivo: Aplicar       # nível oficial da capacidade na matriz
+tema: "Fila de registros com reinserção no fim"
+status: aguardando revisão  # a fazer | em andamento | aguardando revisão | aprovado
+revisoes:
+  tecnica: feita por Claude em 2026-12-21; falta a do Gabriel
+  pedagogica: feita por Claude em 2026-12-21; falta a do Gabriel

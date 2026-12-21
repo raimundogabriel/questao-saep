@@ -19,19 +19,21 @@ Aqui ficam a estrutura dos itens, os modelos, os registros de revisão e a memó
 ├── itens/
 │   ├── _modelo/              # modelo a copiar para cada item novo
 │   └── item-NN/              # um diretório por item atribuído ao Gabriel
-│       ├── item.md           # o item (contexto, suporte, comando, alternativas, gabarito, justificativas)
-│       ├── metadados.yml     # metadados de cadastro
-│       ├── revisao-tecnica.md
-│       ├── revisao-pedagogica.md
-│       └── assets/           # imagens e arquivos de suporte do item
+│       ├── metadados.yml     # cruzamento comum às versões (capacidade, função, subfunção, conhecimento)
+│       └── facil/ | medio/ | dificil/   # uma versão do item por nível de dificuldade, cada uma uma cópia de _modelo/
+│           ├── item.md       # o item (contexto, suporte, comando, alternativas, gabarito, justificativas)
+│           ├── metadados.yml # metadados de cadastro da versão (dificuldade, padrão de desempenho, tema)
+│           ├── revisao-tecnica.md
+│           ├── revisao-pedagogica.md
+│           └── assets/       # imagens e arquivos de suporte da versão
 ├── agentes/                  # prompts dos agentes revisores (técnico e pedagógico)
 └── assets/                   # arquivos compartilhados entre itens
 ```
 
 ## Como criar um item
 
-1. Copie `itens/_modelo/` para `itens/item-NN/` (NN = número do item na tabela de distribuição).
-2. Preencha `metadados.yml` antes de redigir o item.
+1. Copie `itens/_modelo/` para `itens/item-NN/<nivel>/` (NN = número do item na tabela de distribuição; nivel = `facil`, `medio` ou `dificil`).
+2. Preencha `metadados.yml` da versão antes de redigir o item, partindo do cruzamento em `itens/item-NN/metadados.yml`.
 3. Escreva o item em `item.md`.
 4. Registre as revisões técnica e pedagógica nos arquivos de revisão.
 5. Anote o resultado em `.claude/memory/validacoes.md`.
