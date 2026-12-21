@@ -15,6 +15,7 @@ Aqui ficam a estrutura dos itens, os modelos, os registros de revisão e a memó
 ├── docs/
 │   ├── fontes.md             # quais documentos servem de referência e em que versão
 │   ├── regras-elaboracao.md  # regras extraídas das fontes, para os cruzamentos dos itens
+│   ├── fluxo-aprovacao.md    # etapas de revisão, aprovação e escolha das questões
 │   └── checklist-auditoria.md
 ├── itens/
 │   ├── _modelo/              # modelo a copiar para cada item novo
@@ -26,6 +27,8 @@ Aqui ficam a estrutura dos itens, os modelos, os registros de revisão e a memó
 │           ├── revisao-tecnica.md
 │           ├── revisao-pedagogica.md
 │           └── assets/       # imagens e arquivos de suporte da versão
+├── aprovacao/
+│   └── aprovacao-questoes.md # as 15 questões numeradas, com folha de resposta para o Gabriel
 ├── agentes/                  # prompts dos agentes revisores (técnico e pedagógico)
 └── assets/                   # arquivos compartilhados entre itens
 ```
@@ -37,6 +40,7 @@ Aqui ficam a estrutura dos itens, os modelos, os registros de revisão e a memó
 3. Escreva o item em `item.md`.
 4. Registre as revisões técnica e pedagógica nos arquivos de revisão.
 5. Anote o resultado em `.claude/memory/validacoes.md`.
+6. Siga `docs/fluxo-aprovacao.md` para a aprovação e a escolha do Gabriel.
 
 ## Regras do repositório
 
