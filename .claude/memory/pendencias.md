@@ -9,5 +9,6 @@
 | 2026-12-21 | Definir a dificuldade de cada item (vazia na tabela) | 30, 31, 33, 34, 35 | feito | Gabriel pediu uma versão fácil, uma média e uma difícil por item; falta ele escolher qual vai para o SISBIA, se for só uma |
 | 2026-12-21 | Escolher o padrão de desempenho de cada item | 30, 31, 33, 34, 35 | aguardando revisão | Proposta em cada `metadados.yml` de versão; ver `decisoes.md` |
 | 2026-12-21 | Revisar as 15 versões redigidas (3 por item) | 30, 31, 33, 34, 35 | aguardando revisão | Revisões técnica e pedagógica de Claude feitas; falta a do Gabriel |
-| 2026-12-21 | Confirmar se o conhecimento 12 cobre a ordem de criação das tabelas na implantação | 35 (médio) | a fazer | Se não cobrir, trocar o tema por uma configuração do serviço |
-| 2026-12-21 | Devolver `aprovacao/aprovacao-questoes.md` com a decisão de cada questão e a escolha por item (`questão N - nível X`) | 30, 31, 33, 34, 35 | a fazer | Gabriel; depois Claude atualiza os `metadados.yml` conforme `docs/fluxo-aprovacao.md` |
+| 2026-12-21 | Confirmar se o conhecimento 12 cobre a ordem de criação das tabelas na implantação | 35 (médio) | sem efeito | Se não cobrir, trocar o tema por uma configuração do serviço |
+| 2026-12-21 | Devolver `aprovacao/aprovacao-questoes.md` com a decisão de cada questão e a escolha por item (`questão N - nível X`) | 30, 31, 33, 34, 35 | feito | Gabriel; depois Claude atualiza os `metadados.yml` conforme `docs/fluxo-aprovacao.md` |
+| 2026-12-21 | Cadastrar no SISBIA as 5 questões escolhidas e anotar `codigo_sisbia` | 30, 31, 33, 34, 35 | a fazer | Gabriel, com a extensão do navegador, seguindo `aprovacao/passo-a-passo-sisbia.md` |

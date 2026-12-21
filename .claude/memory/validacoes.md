@@ -36,3 +36,4 @@ Uma linha por verificação. Status: `OK`, `Não conforme`, `Pendente`.
 | 2026-12-21 | 15 versões (forma) | Comando com ?, sem termos proibidos; 4 alternativas ordenadas, sem ponto final; fórmula do gabarito; 3 distratores no padrão SISBIA | Conferido por script nos 15 arquivos | OK | Nenhuma |
 
 Revisões das 15 versões feitas por Claude nas perspectivas dos agentes revisor técnico e pedagógico (pasta sisbia_saep). O parecer de cada versão está em `revisao-tecnica.md` e `revisao-pedagogica.md`. Falta a revisão do Gabriel.
+| 2026-12-21 | Escolha do Gabriel | Uma questão por item | Questões 2, 6, 9, 12 e 15 escolhidas; coluna Decisão da folha ficou em branco | OK | Status das 5 escolhidas passou a aprovado; as 10 restantes seguem aguardando revisão como reserva |

@@ -28,7 +28,8 @@ Aqui ficam a estrutura dos itens, os modelos, os registros de revisão e a memó
 │           ├── revisao-pedagogica.md
 │           └── assets/       # imagens e arquivos de suporte da versão
 ├── aprovacao/
-│   └── aprovacao-questoes.md # as 15 questões numeradas, com folha de resposta para o Gabriel
+│   ├── aprovacao-questoes.md # as 15 questões numeradas, com folha de resposta para o Gabriel
+│   └── passo-a-passo-sisbia.md # campos de cada questão escolhida, na ordem das telas do SISBIA
 ├── agentes/                  # prompts dos agentes revisores (técnico e pedagógico)
 └── assets/                   # arquivos compartilhados entre itens
 ```

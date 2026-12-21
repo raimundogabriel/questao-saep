@@ -14,7 +14,7 @@ conhecimentos:
     nome: "Normalização de dados"
 nivel_cognitivo: Aplicar       # nível oficial da capacidade na matriz
 tema: "2FN: chave composta com preço de lista × valor negociado"
-status: aguardando revisão  # a fazer | em andamento | aguardando revisão | aprovado
+status: aprovado            # escolhida pelo Gabriel em 2026-12-21 (aprovacao/aprovacao-questoes.md); falta o cadastro no SISBIA
 revisoes:
   tecnica: feita por Claude em 2026-12-21; falta a do Gabriel
   pedagogica: feita por Claude em 2026-12-21; falta a do Gabriel
