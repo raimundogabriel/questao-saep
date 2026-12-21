@@ -11,6 +11,18 @@ Os documentos de referência ficam no Google Drive e são usados só para leitur
 | agente_revisor_pedagogico.md | sisbia_saep | modificado em 2026-12-21 | Perspectiva do Revisor Pedagógico |
 | item_11_saep_final.md | sisbia_saep | modificado em 2026-12-21 | Exemplo de item aprovado |
 
-Citados no prompt, mas não encontrados no Drive: matriz SAEP em .xls, apostila de elaboração de itens (2021), Checklist_Revisao_Itens.pdf e guia de elaboração de itens v1.1.
+Citados no prompt, mas não encontrados em nenhuma das duas contas do Drive (busca em 2026-12-21):
+
+- Matriz SAEP do curso (.xls), incluindo a aba Detalhamento
+- `TaxonomiaBloomC1-C8.docx`
+- `apostila_elaboracao_de_itens.pdf` (2021)
+- `Checklist_Revisao_Itens.pdf`
+- `taxonomia_revisada.pdf`
+- `R.png`
+- Guia de elaboração de itens v1.1 (2021)
+- Guia da Prática Pedagógica da MSEP, Tempo de Planejar (2020)
+- `guia.pdf` (Avaliação PcD, 2016) e `metodo.pdf` (Adequação Inclusiva, 2015)
+
+Até essas fontes chegarem, as regras vêm de `prompt_saep_melhorado.md`, que já resume a matriz ativa.
 
 Regra de conflito: vale o documento mais recente, e `.claude/memory/decisoes.md` registra qual foi usado.

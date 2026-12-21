@@ -3,12 +3,16 @@ item: null                 # número na tabela de distribuição
 codigo_sisbia: null        # preenchido após o cadastro
 elaborador: null
 dificuldade: null          # Fácil | Médio | Difícil
-capacidade: null           # código da capacidade na matriz
+capacidade: null           # código da capacidade na matriz (C1, C3, C4, C6, C7, C8)
+capacidade_descricao: null
 funcao: null
 subfuncao: null
-padrao_desempenho: null
-conhecimentos: []          # números do catálogo de conhecimentos
-nivel_cognitivo: null
+subfuncao_descricao: null
+padrao_desempenho: null    # escolher na lista de docs/regras-elaboracao.md
+conhecimentos:             # 1 a 3 do catálogo ativo
+  - numero: null
+    nome: null
+nivel_cognitivo: null      # nível oficial da capacidade na matriz
 tema: null
 status: a fazer            # a fazer | em andamento | aguardando revisão | aprovado
 revisoes:
