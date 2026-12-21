@@ -11,4 +11,6 @@
 | 2026-12-21 | Revisar as 15 versões redigidas (3 por item) | 30, 31, 33, 34, 35 | aguardando revisão | Revisões técnica e pedagógica de Claude feitas; falta a do Gabriel |
 | 2026-12-21 | Confirmar se o conhecimento 12 cobre a ordem de criação das tabelas na implantação | 35 (médio) | sem efeito | Se não cobrir, trocar o tema por uma configuração do serviço |
 | 2026-12-21 | Devolver `aprovacao/aprovacao-questoes.md` com a decisão de cada questão e a escolha por item (`questão N - nível X`) | 30, 31, 33, 34, 35 | feito | Gabriel; depois Claude atualiza os `metadados.yml` conforme `docs/fluxo-aprovacao.md` |
-| 2026-12-21 | Cadastrar no SISBIA as 5 questões escolhidas e anotar `codigo_sisbia` | 30, 31, 33, 34, 35 | a fazer | Gabriel, com a extensão do navegador, seguindo `aprovacao/passo-a-passo-sisbia.md` |
+| 2026-12-21 | Cadastrar no SISBIA as 5 questões escolhidas e anotar `codigo_sisbia` | 30, 31, 33, 34, 35 | feito (rascunhos) | Claude cadastrou como rascunho, status "Em criação": SAEP_101805, 101811, 101815, 101817, 101822. "Finalizar criação" não foi acionado |
+| 2026-12-21 | Marcar os checklists de cada aba e acionar "Finalizar criação" nos 5 rascunhos | 30, 31, 33, 34, 35 | a fazer | Gabriel; são declarações do elaborador |
+| 2026-12-21 | Incluir as 4 alternativas do item 33 no SISBIA | 33 | a fazer | O SISBIA recusou o texto com o comando SQL (erro de conexão ao incluir a mídia; provável filtro de segurança). Gabriel inclui como imagem ou consulta o suporte do SISBIA |

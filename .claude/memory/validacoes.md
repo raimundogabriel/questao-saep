@@ -37,3 +37,4 @@ Uma linha por verificação. Status: `OK`, `Não conforme`, `Pendente`.
 
 Revisões das 15 versões feitas por Claude nas perspectivas dos agentes revisor técnico e pedagógico (pasta sisbia_saep). O parecer de cada versão está em `revisao-tecnica.md` e `revisao-pedagogica.md`. Falta a revisão do Gabriel.
 | 2026-12-21 | Escolha do Gabriel | Uma questão por item | Questões 2, 6, 9, 12 e 15 escolhidas; coluna Decisão da folha ficou em branco | OK | Status das 5 escolhidas passou a aprovado; as 10 restantes seguem aguardando revisão como reserva |
+| 2026-12-21 | Cadastro SISBIA | 5 rascunhos completos, só checklists pendentes | 30, 31, 34 e 35 completos (aba Pendências mostra só os checklists); 33 sem alternativas | OK (atenção) | Item 33: incluir alternativas por outro meio. Mídia de texto não tem campo de descrição acessível |

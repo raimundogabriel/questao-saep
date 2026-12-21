@@ -1,6 +1,6 @@
 # Metadados do item 30, versão médio. Cruzamento copiado de ../metadados.yml. Fonte: TABELA DE ITENS.xlsx (Drive, pasta DS-ITENS), lida em 2026-12-21.
 item: 30
-codigo_sisbia: null        # vazio na tabela; preencher após o cadastro
+codigo_sisbia: SAEP_101805   # rascunho no SISBIA (status "Em criação"), criado em 2026-12-21
 elaborador: Gabriel
 dificuldade: Médio
 capacidade: C3
