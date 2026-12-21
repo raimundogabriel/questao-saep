@@ -1,14 +1,17 @@
-# Metadados do item, preenchidos antes de redigir
+# Metadados do item NN, preenchidos antes de redigir.
+# Fonte: TABELA DE ITENS.xlsx (Drive, pasta DS-ITENS), com a data da leitura.
 item: null                 # número na tabela de distribuição
 codigo_sisbia: null        # preenchido após o cadastro
 elaborador: null
 dificuldade: null          # Fácil | Médio | Difícil
-capacidade: null           # código da capacidade na matriz
+capacidade: null           # código da capacidade na matriz (ex.: C3)
+capacidade_descricao: null
 funcao: null
-subfuncao: null
-padrao_desempenho: null
-conhecimentos: []          # números do catálogo de conhecimentos
-nivel_cognitivo: null
+subfuncao: null            # entre aspas (ex.: "2.4")
+subfuncao_descricao: null
+padrao_desempenho: null    # escolher na lista de docs/regras-elaboracao.md
+conhecimentos: []          # lista de {numero, nome} do catálogo de conhecimentos
+nivel_cognitivo: null      # nível oficial da capacidade na matriz
 tema: null
 status: a fazer            # a fazer | em andamento | aguardando revisão | aprovado
 revisoes:
