@@ -30,11 +30,11 @@ Arquivo para o Gabriel aprovar as 15 questões e devolver a escolha. O passo a p
 
 ## Escolha por item
 
-- Item 30 (questões 1 a 3): questão ___ - nível ________
-- Item 31 (questões 4 a 6): questão ___ - nível ________
-- Item 33 (questões 7 a 9): questão ___ - nível ________
-- Item 34 (questões 10 a 12): questão ___ - nível ________
-- Item 35 (questões 13 a 15): questão ___ - nível ________
+- Item 30 (questões 1 a 3): questão 2 - nível médio
+- Item 31 (questões 4 a 6): questão 6 - nível difícil
+- Item 33 (questões 7 a 9): questão 9 - nível difícil
+- Item 34 (questões 10 a 12): questão 12 - nível difícil
+- Item 35 (questões 13 a 15): questão 15 - nível difícil
 
 ## Questões
 
