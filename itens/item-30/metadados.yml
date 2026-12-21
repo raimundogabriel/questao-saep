@@ -1,14 +1,18 @@
-# Metadados do item, preenchidos antes de redigir
-item: 30                   # número na tabela de distribuição
-codigo_sisbia: null        # preenchido após o cadastro
+# Metadados do item 30. Fonte: TABELA DE ITENS.xlsx (Drive, pasta DS-ITENS), lida em 2026-12-21.
+item: 30
+codigo_sisbia: null        # vazio na tabela; preencher após o cadastro
 elaborador: Gabriel
-dificuldade: null          # Fácil | Médio | Difícil
-capacidade: null           # código da capacidade na matriz
-funcao: null
-subfuncao: null
-padrao_desempenho: null
-conhecimentos: []          # números do catálogo de conhecimentos
-nivel_cognitivo: null
+dificuldade: null          # vazio na tabela; Fácil | Médio | Difícil
+capacidade: C3
+capacidade_descricao: "Aplicar lógica de programação na resolução de problemas computacionais."
+funcao: 2
+subfuncao: "2.4"
+subfuncao_descricao: "Codificar sistemas"
+padrao_desempenho: null    # escolher na lista de docs/regras-elaboracao.md
+conhecimentos:
+  - numero: 7
+    nome: "Estrutura de dados"
+nivel_cognitivo: Aplicar       # nível oficial da capacidade na matriz
 tema: null
 status: a fazer            # a fazer | em andamento | aguardando revisão | aprovado
 revisoes:

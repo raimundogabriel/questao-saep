@@ -1,14 +1,18 @@
-# Metadados do item, preenchidos antes de redigir
-item: 33                   # número na tabela de distribuição
-codigo_sisbia: null        # preenchido após o cadastro
+# Metadados do item 33. Fonte: TABELA DE ITENS.xlsx (Drive, pasta DS-ITENS), lida em 2026-12-21.
+item: 33
+codigo_sisbia: null        # vazio na tabela; preencher após o cadastro
 elaborador: Gabriel
-dificuldade: null          # Fácil | Médio | Difícil
-capacidade: null           # código da capacidade na matriz
-funcao: null
-subfuncao: null
-padrao_desempenho: null
-conhecimentos: []          # números do catálogo de conhecimentos
-nivel_cognitivo: null
+dificuldade: null          # vazio na tabela; Fácil | Médio | Difícil
+capacidade: C4
+capacidade_descricao: "Utilizar técnicas de modelagem e linguagem na manipulação de banco de dados."
+funcao: 1
+subfuncao: "1.1"
+subfuncao_descricao: "Realizar interação com banco de dados"
+padrao_desempenho: null    # escolher na lista de docs/regras-elaboracao.md
+conhecimentos:
+  - numero: 10
+    nome: "Linguagens DDL, DML e DCL"
+nivel_cognitivo: Aplicar       # nível oficial da capacidade na matriz
 tema: null
 status: a fazer            # a fazer | em andamento | aguardando revisão | aprovado
 revisoes:

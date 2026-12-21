@@ -14,6 +14,7 @@ Aqui ficam a estrutura dos itens, os modelos, os registros de revisão e a memó
 │   └── memory-handoffs/      # atualizações de memória preparadas para aplicar via Claude Code ou commit manual
 ├── docs/
 │   ├── fontes.md             # quais documentos servem de referência e em que versão
+│   ├── regras-elaboracao.md  # regras extraídas das fontes, para os cruzamentos dos itens
 │   └── checklist-auditoria.md
 ├── itens/
 │   ├── _modelo/              # modelo a copiar para cada item novo
