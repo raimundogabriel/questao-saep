@@ -59,3 +59,16 @@ Cada frase substitui o parágrafo que começa com "Os estudantes que acertaram".
 - Em 21/12 o texto com CREATE TABLE ... CHECK em texto simples falhou com "0 Unknown Error", que indica a resposta cortada antes de chegar ao sistema. Em 22/12 o texto com as palavras-chave em itálico e o prefixo "Fórmula SQL:" gravou.
 - O itálico parte as palavras-chave no HTML (por exemplo `<em>CREATE TABLE</em>`), o que desfaz o padrão que um filtro de segurança procuraria.
 - Conclusão (inferida, não confirmada): o mais provável é um filtro contra comandos SQL de criação ou alteração, e não uma regra de itálico. O suporte do SISBIA pode confirmar.
+
+## Atualização 22/12/2026, depois da resposta do Gabriel
+
+Pedido do Gabriel: padronizar a justificativa da correta pelo modelo dos slides, marcar os checklists de Contexto e Comando e deixar os itens prontos para ele finalizar.
+
+| Item | Esperado | Encontrado | Status | Correção sugerida |
+|---|---|---|---|---|
+| 30, 31, 33, 34, 35 justificativa da correta | Modelo dos slides 34 e 46 | Frase automática trocada pela frase do modelo (lista acima), raciocínio mantido | OK (aplicado e salvo) | Nenhuma |
+| 33 contexto | Contexto neutro | Gabriel já tinha trocado a 1ª frase por "O sistema de recursos humanos de uma empresa usa um banco de dados que segue o padrão ANSI da linguagem SQL." | OK | Nenhuma |
+| 33 alternativas | Sem prefixo, alinhadas ao comando | Prefixo "Fórmula SQL:" e "Correta./Incorreta." já removidos pelo Gabriel; gravação com itálico nas palavras-chave aceita | OK | Nenhuma |
+| 30 ordem das opções | Ordem crescente (inferido) | Mantida A "2 0 2", B "1 4 5", C "1 3 1" (gabarito), D "1 2 2" | Atenção (não aplicado) | Opcional: reordenar e o gabarito passa para B |
+
+Checklists no SISBIA: Contexto 9 de 9, Comando 5 de 5 e Alternativas 9 de 9 nos cinco itens. Depois de recarregar, a aba Pendências dos itens 33, 34 e 35 ficou vazia e o botão "Finalizar criação" ficou disponível; nos itens 30 e 31 cada marcação e cada gravação mostraram mensagem de sucesso. "Finalizar criação" não foi acionado: fica com o Gabriel.

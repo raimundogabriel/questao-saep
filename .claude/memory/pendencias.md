@@ -15,4 +15,6 @@
 | 2026-12-21 | Marcar os checklists de cada aba e acionar "Finalizar criação" nos 5 rascunhos | 30, 31, 33, 34, 35 | a fazer | Gabriel; são declarações do elaborador |
 | 2026-12-21 | Incluir as 4 alternativas do item 33 no SISBIA | 33 | a fazer | O SISBIA recusou o texto com o comando SQL (erro de conexão ao incluir a mídia; provável filtro de segurança). Gabriel inclui como imagem ou consulta o suporte do SISBIA |
 | 2026-12-22 | Aplicar (ou recusar) as correções da conferência pelos slides | 30, 33 e todos (justificativa da correta) | a fazer | Gabriel decide; textos prontos em aprovacao/conferencia-sisbia-2026-12-22.md |
-| 2026-12-22 | Marcar os checklists de Contexto e Comando | 30, 31, 33, 34, 35 | aguardando Gabriel | Conferidos: todos valem, exceto "contexto e comando inter-relacionados" no 33 |
+| 2026-12-22 | Marcar os checklists de Contexto e Comando | 30, 31, 33, 34, 35 | feito | Marcados em 22/12 com o sim do Gabriel |
+| 2026-12-22 | Clicar "Finalizar criação" no SISBIA | 30, 31, 33, 34, 35 | com o Gabriel | Todos os checklists marcados; justificativa padronizada |
+| 2026-12-22 | Decidir reordenar as opções do item 30 | 30 | opcional | Gabarito passaria de C para B |
