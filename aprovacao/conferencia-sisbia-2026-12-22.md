@@ -72,3 +72,23 @@ Pedido do Gabriel: padronizar a justificativa da correta pelo modelo dos slides,
 | 30 ordem das opções | Ordem crescente (inferido) | Mantida A "2 0 2", B "1 4 5", C "1 3 1" (gabarito), D "1 2 2" | Atenção (não aplicado) | Opcional: reordenar e o gabarito passa para B |
 
 Checklists no SISBIA: Contexto 9 de 9, Comando 5 de 5 e Alternativas 9 de 9 nos cinco itens. Depois de recarregar, a aba Pendências dos itens 33, 34 e 35 ficou vazia e o botão "Finalizar criação" ficou disponível; nos itens 30 e 31 cada marcação e cada gravação mostraram mensagem de sucesso. "Finalizar criação" não foi acionado: fica com o Gabriel.
+
+## Conferência com o prompt atualizado (23/12/2026)
+
+Fonte: `prompt_saep_melhorado.md` (Drive, pasta sisbia_saep), alterado por Procópio em 22/12/2026 às 14:13 UTC, lido em 23/12/2026. Os agentes revisores foram alterados no mesmo minuto. Base desta conferência: os textos dos rascunhos como estavam no SISBIA em 22/12 às 10h30 (horário de Brasília) e os arquivos do repositório; o SISBIA não foi aberto.
+
+Regra nova verificada (seção 7): "Ordenação lógica obrigatória: ordene as alternativas por critério explícito (alfabético, numérico crescente/decrescente, cronológico, ordem de aparição no texto ou tamanho crescente/decrescente)."
+
+| Item | Esperado | Encontrado | Status | Correção sugerida |
+|---|---|---|---|---|
+| 30 ordem | Critério explícito | A "2 0 2", B "1 4 5", C "1 3 1", D "1 2 2": ordem numérica decrescente (202, 145, 131, 122) | OK | Nenhuma. A troca para crescente (gabarito B) fica opcional, não obrigatória |
+| 31 ordem | Critério explícito | "5 2 1", "5 6 7 8", "5 7 8", "5 8": crescente comparando valor a valor (o segundo valor sobe: 2, 6, 7, 8) | OK | Nenhuma |
+| 33 ordem | Critério explícito | Textos com o mesmo tamanho (184 e 185 caracteres); em ordem alfabética crescente do texto (A ">", B ">=", C "NOT NULL,", D "UNIQUE,") | Atenção (critério existe, mas é pouco visível) | Nenhuma obrigatória |
+| 34 ordem | Critério explícito | Textos com 164 caracteres; em ordem alfabética decrescente pela lista de atributos de PRODUTO | Atenção (critério existe, mas é pouco visível) | Nenhuma obrigatória |
+| 35 ordem | Critério explícito | 60, 63, 70, 73: crescente | OK | Nenhuma |
+| 30, 31, 34, 35 suporte | Seção 5: suporte com "Fonte:" e "Descrição acessível:" | No SISBIA (leitura de 22/12) o suporte tem "Referência: Elaborado pelo autor." e não tem a descrição acessível; o texto existe no repositório | Não conforme com o prompt (os slides só exigem descrição para imagem) | Incluir no fim do bloco do suporte a linha "Descrição acessível:" já escrita em itens/item-30/medio, item-31/dificil, item-34/dificil e item-35/dificil (arquivo item.md de cada um) |
+| 5 itens, justificativa da correta | Seção 8: "Os estudantes que acertaram este item, provavelmente, são capazes de..." | Modelo dos slides ("O estudante que escolheu esta alternativa é capaz de..."), escolha do Gabriel em 22/12 | Divergência registrada, mantida a escolha do Gabriel | Nenhuma |
+| 5 itens, distratores | Seção 8: começar com "Incorreta." | Começam com "O estudante pode ter escolhido esta alternativa pois", como nos slides e na tela do SISBIA | Divergência registrada | Nenhuma (o interruptor CORRETA/INCORRETA do SISBIA já marca) |
+| 30, 31, 35 pontuação | Pergunta com números: maiúscula e sem ponto final | Números sem ponto final | OK | Nenhuma |
+
+Conclusão: os cinco itens seguem um critério explícito de ordenação, então nenhum gabarito precisa mudar. O único ponto novo que falta nos rascunhos é a descrição acessível do suporte nos itens 30, 31, 34 e 35.
